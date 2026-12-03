@@ -3,6 +3,8 @@
 A Chrome extension that answers selected multiple-choice questions using the
 Groq API.
 
+**Developer:** Zeb
+
 ## Install
 
 1. Download or clone this repository.
